@@ -1,0 +1,62 @@
+PS C:\Node.js_YT_HarryBhai> node --version
+v24.16.0
+
+PS C:\Node.js_YT_HarryBhai> npm --version 
+11.13.0
+
+npm init - creates a package.json file.
+
+npm i - creates a package-lock.json file.
+
+npm i express- creates node_modules folder.
+we never push this folder to github.it is very heavy folder.containns large amount of files and folders.
+node_modules caontains all dependencies.
+
+npm i -g nodemon
+use to install a package globally
+
+
+npm i --save-dev nodemon - use nodemon as a dev dependency.
+
+npm uninstall - to delete dependency.
+
+package-lock.json - contains a dependencies tree.
+some dependencies also have dependencies.
+
+*******************************************
+
+//import file 
+
+second.js
+Arpita = {
+  name : "Arpita",
+  developer : true
+}
+module.exports = Arpita
+
+index.js 
+
+const arpita = require('./second')
+console.log(arpita);
+ 
+****************************************************
+
+modules
+os modules - 
+path module - dirname,basename
+fs module (file system)
+-readFile to read data
+-readFileSync use toString to read data.block intentionally.
+url module - 
+
+.mjx module - es6 module.
+export default funtion name.to avoid { brackets } in another file.
+import {} from "./filename.js"
+
+event driven architecture-to fire event and listen to that listen.
+
+nodemon - server reloads.
+
+express - framework
+
+
